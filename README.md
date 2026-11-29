@@ -4,8 +4,13 @@ A Vensim model that shows how supply and demand shocks spread through a vaccine
 supply chain, and which policies make the chain more resilient.
 
 Course project for *Systems Analysis*, Department of Industrial Engineering,
-Sharif University of Technology. Group project (3 members), supervised by
-Dr. Mehdi Bastan.
+Sharif University of Technology. Supervised by Dr. Mehdi Bastan.
+
+## Team
+
+- Sara Yadegari
+- Raha Sajjadifar
+- Aylin Ayati
 
 ## Problem
 
@@ -108,32 +113,8 @@ behavior reproduction, and sensitivity analysis.
 model/            Vensim models: CLD, baseline and scenarios 2-7
 model/tests/      extreme-condition tests
 results/          figures (English) and scenario_summary.csv
-scripts/          Python code that regenerates the figures
+scripts/          Python code used to regenerate the English figures
 ```
-
-## How to run
-
-**Vensim:** install Vensim PLE (free for education), open any `.mdl` file in
-`model/`, and click Simulate. Variable names inside the models are in Persian.
-
-**Figures (optional):** from the repository root run
-
-```
-pip install numpy pandas matplotlib
-python scripts/make_figures.py
-```
-
-The script re-implements the model equations in Python, using the same Euler
-method and time step as Vensim, so the English figures could be produced. Its
-results match the Vensim table above exactly for all 7 scenarios.
-
-## Video walkthrough
-
-[PASTE VIDEO LINK HERE]
-
-## My contribution
-
-[WRITE 2-3 SENTENCES: what exactly you did in the group]
 
 ## Limitations
 
@@ -141,6 +122,32 @@ The model is deterministic and single-product, and it is not calibrated with rea
 data. It is meant for structural insight and policy comparison, not for exact
 forecasting. The full project report is in Persian and is not included here.
 
-## License
+## Tools
 
-MIT
+Vensim (system dynamics modeling and simulation), Python (numpy, pandas,
+matplotlib) for the figures.
+
+## Future work
+
+- Add random and seasonal demand to test resilience under uncertainty.
+- Make supplier diversity and organizational learning endogenous feedback loops.
+- Extend the model to parallel producers and a multi-echelon distribution
+  network (this would allow the bullwhip effect to appear).
+- Add cost variables and use optimization to minimize total cost.
+- Calibrate the model with real COVID-19 data.
+- Run Monte Carlo sensitivity analysis to find the best mix of the four policies.
+
+## References
+
+- Abbasian, P., Torabi, S. A., & Mansouri, S. A. (2023). Modeling a closed-loop
+  vaccine supply chain with transshipments to minimize wastage and threats to
+  the public: A system dynamics approach. *Socio-Economic Planning Sciences, 87*, 101555.
+- Barlas, Y. (1996). Formal aspects of model validity and validation in system
+  dynamics. *System Dynamics Review, 12*(3), 183-210.
+- Forrester, J. W. (1961). *Industrial Dynamics*. MIT Press.
+- Hay, M., Teichert, A., Kilz, S., & Vosen, A. (2025). Resilience in the vaccine
+  supply chain: Learning from the COVID-19 pandemic. *Vaccines, 13*(2), 142.
+- Ponomarov, S. Y., & Holcomb, M. C. (2009). Understanding the concept of supply
+  chain resilience. *The International Journal of Logistics Management, 20*(1), 124-143.
+- Sterman, J. D. (2000). *Business Dynamics: Systems Thinking and Modeling for a
+  Complex World*. McGraw-Hill.
