@@ -1,0 +1,8 @@
+scenario,min_service_level,peak_shortage_dose_per_month,cumulative_shortage_dose,min_resilience_index
+1. Baseline,0.819,16323,265345,0.578
+2. Supplier diversification,0.877,11069,172646,0.692
+3. Strategic reserve,0.819,16323,265345,0.8
+4. Capacity expansion,0.819,16323,266975,0.577
+5. Agile distribution,0.824,15815,235670,0.573
+6. Combined policy,0.879,10899,128750,0.907
+7. Dual shock,0.644,33823,478281,0.429
