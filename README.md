@@ -9,7 +9,7 @@ Sharif University of Technology. Supervised by Dr. Mehdi Bastan.
 ## Team
 
 - Sara Yadegari
-- Raha Sajjadifar
+- Raha Sajadifar
 - Aylin Ayati
 
 ## Problem
